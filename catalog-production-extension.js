@@ -21,6 +21,4 @@
 
   additions.forEach(item=>{ if(!products.some(p=>p.model===item.model)) products.push(item); });
 
-  const sharp=products.find(p=>p.model==='SJ-TD18R-W');
-  if(sharp){ sharp.price=54830; sharp.verifiedAt="2026-11-01"; }
 })();

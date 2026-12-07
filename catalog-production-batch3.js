@@ -9,6 +9,6 @@
     {maker:"AQUA", model:"AQR-17A-C", status:"発売中", price:54800, capacity:170, width:530, doorType:"右開き", doors:2, freezerTotal:68, vegetable:null, vegetablePos:null, energy:247, autoIce:false, smartphone:false, features:["68L・3段冷凍室","ローボディ","耐熱100℃テーブル","壁ピタ設置"], source:"https://www.yodobashi.com/?word=AQR-17A-C", verifiedAt:"2026-11-03"}
   ];
   additions.forEach(item=>{if(!products.some(p=>p.model===item.model)) products.push(item);});
-  const verifiedPrices={"NR-B16C3-W":46840,"MR-P17M-W":53370,"AQR-36A(DS)":81000,"SJ-TD18R-W":54830,"MR-CX33M-W":109100,"MR-CX37M-H":124080};
-  Object.entries(verifiedPrices).forEach(([model,price])=>{const p=products.find(x=>x.model===model);if(p){p.price=price;p.verifiedAt=(model==="SJ-TD18R-W")?"2026-10-19":((model==="AQR-36A(DS)")?"2026-10-10":((model==="MR-CX37M-H")?"2026-09-07":((model==="MR-CX33M-W")?"2026-09-13":"2026-09-11")));}});
+  const verifiedPrices={"NR-B16C3-W":46840,"MR-P17M-W":53370,"AQR-36A(DS)":81000,"MR-CX33M-W":109100,"MR-CX37M-H":124080};
+  Object.entries(verifiedPrices).forEach(([model,price])=>{const p=products.find(x=>x.model===model);if(p){p.price=price;p.verifiedAt=((model==="AQR-36A(DS)")?"2026-10-10":((model==="MR-CX37M-H")?"2026-09-07":((model==="MR-CX33M-W")?"2026-09-13":"2026-09-11")));}});
 })();
